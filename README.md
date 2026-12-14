@@ -6,6 +6,16 @@
     <strong>Design Once. Certify Everyone in Seconds.</strong><br />
     Create and download hundreds of personalized PDF certificates right inside your browser—no login, no database, and completely free forever.
   </p>
+
+  <p>
+    <a href="https://nexcert-rd.web.app" target="_blank">
+      <img src="https://img.shields.io/badge/Live_Website-nexcert--rd.web.app-ec2b30?style=for-the-badge&logo=firebase&logoColor=white" alt="Live Website" />
+    </a>
+  </p>
+
+  <p>
+    🌐 <strong>Live App:</strong> <a href="https://nexcert-rd.web.app">https://nexcert-rd.web.app</a>
+  </p>
 </div>
 
 ---
